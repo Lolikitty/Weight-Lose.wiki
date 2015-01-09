@@ -4,3 +4,5 @@
 
 說明：主畫面。
 
+![](https://lh3.googleusercontent.com/-oLGP3wXXWXg/VK9A5Em9HFI/AAAAAAAAA8s/PEdd6sndjoI/w574-h1019-no/%E6%B8%9B%E8%82%A5%E6%AD%A3%E5%BC%8F2-03.png)
+
